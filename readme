@@ -1,0 +1,9 @@
+Me ayude con el IDE CURSOR, e hice un generador de números pseudoaleatorios, ya que no son completamente al azar sino que dependen de una fórmula. Por eso, si uso la misma semilla, se generan los mismos números.
+Usé el método de congruencia lineal, que toma una semilla y aplica una fórmula matemática para generar el siguiente número.
+La fórmula es: Xn+1 = (a * Xn + c) mod m, donde a, c y m son constantes y Xn es la semilla.
+
+Generé varios números usando valores chicos para entender mejor cómo funciona, y los dividí en intervalos entre 0 y 1. Después conté cuántos caían en cada grupo para ver si la distribución era más o menos uniforme.
+
+También usé SHUFFLE para mezclar una lista de forma aleatoria y después SORT para ordenarla.
+
+En el bonus simulé eventos aleatorios, como la cantidad de pedidos, usando números al azar para representar cuántos ocurren en un momento
